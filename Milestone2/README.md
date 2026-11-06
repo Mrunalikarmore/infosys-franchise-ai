@@ -579,7 +579,7 @@ The application exposes REST API endpoints through FastAPI.
 | POST | `/api/admin/users/{uid}/role` | Changes a user's role. |
 | POST | `/api/admin/users/{uid}/lock` | Locks or unlocks a user. |
 
-### Business and Copilot APIs
+### 11.Business and Copilot APIs
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -724,66 +724,7 @@ The password is generated or retrieved from the configured `DEMO_PASSWORD` secre
 Use separate accounts to test the permissions of each role.
 
 ---
-
-## 14. Screenshots
-
-Add actual application screenshots to the `Screenshots/` folder.
-
-### Authentication
-
-**Login Page**
-
-![Login Page](Screenshots/login.png)
-
-**Signup Page**
-
-![Signup Page](Screenshots/signup.png)
-
-### User Profile
-
-![Profile Page](Screenshots/profile.png)
-
-### Admin Dashboard
-
-![Admin Dashboard](Screenshots/admin_dashboard.png)
-
-### Role-Based Access Control
-
-![Restricted Access – HTTP 403](Screenshots/role_access_denied.png)
-
-### AI Copilot
-
-![AI Copilot](Screenshots/copilot.png)
-
-### Agent Dashboards
-
-**Workforce Agent**
-
-![Workforce](Screenshots/workforce.png)
-
-**Outlets Agent**
-
-![Outlets](Screenshots/outlets.png)
-
-**Inventory Agent**
-
-![Inventory](Screenshots/inventory.png)
-
-**Marketing Agent**
-
-![Marketing](Screenshots/marketing.png)
-
-**Sentiment Agent**
-
-![Sentiment](Screenshots/sentiment.png)
-
-**Audit Agent**
-
-![Audit](Screenshots/audit.png)
-
----
-
-## 15. Security Considerations
+## 14. Security Considerations
 
 - Passwords are stored as Bcrypt hashes.
 - JWT secrets are loaded through environment variables and Colab Secrets.
@@ -799,7 +740,7 @@ Add actual application screenshots to the `Screenshots/` folder.
 
 ---
 
-## 16. Testing and Validation
+## 15. Testing and Validation
 
 The following tests should be performed before final submission.
 
@@ -826,7 +767,7 @@ Update this table with your actual test results after verification.
 
 ---
 
-## 17. Project Learning Outcomes
+## 16. Project Learning Outcomes
 
 Through this milestone, the following technical concepts and practical skills are demonstrated:
 
@@ -848,7 +789,7 @@ Through this milestone, the following technical concepts and practical skills ar
 
 ---
 
-## 18. Future Enhancements
+## 17. Future Enhancements
 
 Potential improvements for future versions include:
 
@@ -865,7 +806,7 @@ Potential improvements for future versions include:
 
 ---
 
-## 19. Project Information
+## 18. Project Information
 
 | Field | Details |
 |---|---|
@@ -884,7 +825,7 @@ Potential improvements for future versions include:
 
 ---
 
-## 20. Acknowledgement
+## 19. Acknowledgement
 
 Developed as part of **Infosys Springboard Internship 7.0 – Batch 4, Milestone 2**.
 
